@@ -1,0 +1,7 @@
+c:\users\statio121\documents\visual studio 2010\Projects\WindowsFormsApplication22\WindowsFormsApplication22\bin\Debug\WindowsFormsApplication22.exe
+c:\users\statio121\documents\visual studio 2010\Projects\WindowsFormsApplication22\WindowsFormsApplication22\bin\Debug\WindowsFormsApplication22.pdb
+c:\users\statio121\documents\visual studio 2010\Projects\WindowsFormsApplication22\WindowsFormsApplication22\obj\x86\Debug\WindowsFormsApplication22.Properties.Resources.resources
+c:\users\statio121\documents\visual studio 2010\Projects\WindowsFormsApplication22\WindowsFormsApplication22\obj\x86\Debug\WindowsFormsApplication22.csproj.GenerateResource.Cache
+c:\users\statio121\documents\visual studio 2010\Projects\WindowsFormsApplication22\WindowsFormsApplication22\obj\x86\Debug\WindowsFormsApplication22.exe
+c:\users\statio121\documents\visual studio 2010\Projects\WindowsFormsApplication22\WindowsFormsApplication22\obj\x86\Debug\WindowsFormsApplication22.pdb
+c:\users\statio121\documents\visual studio 2010\Projects\WindowsFormsApplication22\WindowsFormsApplication22\obj\x86\Debug\WindowsFormsApplication22.CalcuGrade.resources
